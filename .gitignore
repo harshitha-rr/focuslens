@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/wasm/
+public/models/
+e2e/.cache/
+e2e/shots/
+.DS_Store
+dist-e2e/
